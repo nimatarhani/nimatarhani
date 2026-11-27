@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm nima tarhani , full stack developer & ai vibe coder.<br>
+I'm nima tarhani , ai--native full stack developer.<br>
 
 
 ## 🌐 Socials:
